@@ -35,13 +35,13 @@ pnpm build
 pnpm exec cf auth login
 ```
 
-手動でデプロイする場合は下記のコマンドを使用します。`cf deploy` が Vite+ のビルドと Workers へのデプロイを行います。
+`main` への自動デプロイは Cloudflare Workers Builds が行います。手動でデプロイする場合は下記のコマンドを使用します。`cf deploy` が Vite+ のビルドと Workers へのデプロイを行います。
 
 ```
 pnpm deploy
 ```
 
-複数の Cloudflare アカウントにアクセスできるトークンを使う場合は、`CLOUDFLARE_ACCOUNT_ID` を設定してください。CI はリポジトリシークレット `CLOUDFLARE_API_TOKEN` と `CLOUDFLARE_ACCOUNT_ID` を使います。
+複数の Cloudflare アカウントにアクセスできるトークンを使う場合は、`CLOUDFLARE_ACCOUNT_ID` を設定してください。
 
 ## License
 
