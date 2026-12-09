@@ -39,3 +39,9 @@ __screenshots__/
 *.timestamp-*-*.mjs
 
 .wrangler
+
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+.cloudflare/
