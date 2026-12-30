@@ -14,6 +14,8 @@ TCG(MtG、遊戯王)で使うことを想定し、ツールをまとめたWebア
 
 ## Setup
 
+Node.js 26.15.1 と pnpm 12.31.0 を使います。Node.js のバージョンは `.node-version`、pnpm のバージョンは `package.json` の `packageManager` で固定しています。Cloudflare Workers Builds もこれらのファイルを読みます。
+
 ```
 git clone git@github.com:Shade4827/tcg-assistant.git
 cd tcg-assistant

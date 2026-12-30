@@ -24,8 +24,8 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0",
-    "@tsconfig/node24": "^24.0.6",
-    "@types/node": "^24.19.2",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vue/tsconfig": "^0.9.1",
     "cf": "1.0.0",
@@ -39,7 +39,7 @@
     "vue-tsc": "^3.3.14"
   },
   "engines": {
-    "node": "^24.22.1"
+    "node": "^26.15.1"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.31.0"
 }
